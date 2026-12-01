@@ -103,9 +103,7 @@ public class Example {
         double averageDepth = classCount == 0 ? 0.0 : (double) totalDepth / classCount;
         double averageFields = classCount == 0 ? 0.0 : (double) totalFields / classCount;
         double averageOverrides = classCount == 0 ? 0.0 : (double) totalOverrides / classCount;
-        var project = new ProjectMetrics(
-                classCount, maxDepth, averageDepth, averageFields, averageOverrides,
-                new Abc(totalA, totalB, totalC));
+        var project = new ProjectMetrics(classCount, maxDepth, averageDepth, averageFields, averageOverrides, new Abc(totalA, totalB, totalC));
         return new Report(project, classes);
     }
 
@@ -124,14 +122,13 @@ public class Example {
         System.out.printf(Locale.ROOT, "Project ABC | A=%d | B=%d | C=%d | ABC=%.3f%n", abc.a(), abc.b(), abc.c(), abc.value());
     }
 
-    private static int inheritanceDepth(ClassNode type, Map<String, ClassNode> types)
-            throws IOException {
+    private static int inheritanceDepth(ClassNode type, Map<String, ClassNode> types) throws IOException {
         int depth = 0;
         var visited = new HashSet<String>();
         ClassNode current = type;
         while (current.superName != null) {
             if (!visited.add(current.name)) {
-                throw new IOException("Цикл в иерархии наследования: " + current.name);
+                throw new IOException("Cycle in the inheritance hierarchy: " + current.name);
             }
             ClassNode parent = types.get(current.superName);
             if (parent == null) {
@@ -246,6 +243,5 @@ public class Example {
         return className.substring(0, className.lastIndexOf('/') + 1);
     }
 
-    private record MethodKey(String name, String descriptor) {
-    }
+    private record MethodKey(String name, String descriptor) { }
 }
