@@ -1,0 +1,113 @@
+{
+  "project": {
+    "classCount": 8,
+    "maxInheritanceDepth": 1,
+    "averageInheritanceDepth": 0.625,
+    "averageFieldCount": 0.875,
+    "averageOverriddenMethods": 0.75,
+    "abc": {
+      "a": 6,
+      "b": 35,
+      "c": 7,
+      "value": 36.193922141707716
+    }
+  },
+  "classes": [
+    {
+      "name": "P3",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "AKt",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 20,
+        "c": 7,
+        "value": 22.02271554554524
+      }
+    },
+    {
+      "name": "P2",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "P1",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "Point",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "P4",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "YImpl",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "X",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    }
+  ]
+}
