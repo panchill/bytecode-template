@@ -1,0 +1,3317 @@
+{
+  "project": {
+    "classCount": 275,
+    "maxInheritanceDepth": 4,
+    "averageInheritanceDepth": 0.5272727272727272,
+    "averageFieldCount": 3.1272727272727274,
+    "averageOverriddenMethods": 1.28,
+    "abc": {
+      "a": 1655,
+      "b": 7437,
+      "c": 1049,
+      "value": 7690.7993732771365
+    }
+  },
+  "classes": [
+    {
+      "name": "com/alibaba/fescar/core/message/CodecTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 12,
+        "c": 0,
+        "value": 13.416407864998739
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/TmRpcClientTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfigTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/context/RootContext",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 21,
+        "c": 4,
+        "value": 21.400934559032695
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/context/ThreadLocalContextCore",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 8,
+        "c": 0,
+        "value": 8.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/context/ContextCoreLoader$ContextCoreHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "value": 3.7416573867739413
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/context/ContextCoreLoader",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/context/ThreadLocalContextCore$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchRegisterRequest",
+      "depth": 3,
+      "fields": 5,
+      "overrides": 4,
+      "abc": {
+        "a": 8,
+        "b": 28,
+        "c": 8,
+        "value": 30.199337741083
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToRM",
+      "depth": 2,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchRegisterResponse",
+      "depth": 3,
+      "fields": 3,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 0,
+        "value": 7.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndRequest",
+      "depth": 3,
+      "fields": 2,
+      "overrides": 2,
+      "abc": {
+        "a": 5,
+        "b": 15,
+        "c": 3,
+        "value": 16.09347693943108
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalCommitResponse",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalStatusResponse",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionResponse",
+      "depth": 2,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 1,
+        "b": 10,
+        "c": 1,
+        "value": 10.099504938362077
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchReportRequest",
+      "depth": 3,
+      "fields": 5,
+      "overrides": 4,
+      "abc": {
+        "a": 8,
+        "b": 28,
+        "c": 8,
+        "value": 30.199337741083
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractGlobalEndResponse",
+      "depth": 3,
+      "fields": 1,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 0,
+        "value": 7.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndResponse",
+      "depth": 3,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 1,
+        "b": 10,
+        "c": 1,
+        "value": 10.099504938362077
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalStatusRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalCommitRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchRollbackResponse",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryResponse",
+      "depth": 3,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 5,
+        "c": 2,
+        "value": 5.385164807134504
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchCommitRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequest",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchRollbackRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalRollbackResponse",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchReportResponse",
+      "depth": 3,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalBeginResponse",
+      "depth": 3,
+      "fields": 3,
+      "overrides": 3,
+      "abc": {
+        "a": 6,
+        "b": 19,
+        "c": 6,
+        "value": 20.808652046684813
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalLockQueryRequest",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractBranchEndRequest",
+      "depth": 3,
+      "fields": 6,
+      "overrides": 2,
+      "abc": {
+        "a": 16,
+        "b": 36,
+        "c": 14,
+        "value": 41.80908992073375
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/AbstractTransactionRequestToTC",
+      "depth": 2,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/BranchCommitResponse",
+      "depth": 4,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/transaction/GlobalBeginRequest",
+      "depth": 3,
+      "fields": 3,
+      "overrides": 4,
+      "abc": {
+        "a": 5,
+        "b": 16,
+        "c": 3,
+        "value": 17.029386365926403
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/AbstractIdentifyResponse",
+      "depth": 2,
+      "fields": 3,
+      "overrides": 2,
+      "abc": {
+        "a": 4,
+        "b": 12,
+        "c": 7,
+        "value": 14.45683229480096
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/AbstractMessage",
+      "depth": 0,
+      "fields": 27,
+      "overrides": 1,
+      "abc": {
+        "a": 16,
+        "b": 38,
+        "c": 7,
+        "value": 41.82104733265297
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/RegisterRMRequest",
+      "depth": 2,
+      "fields": 2,
+      "overrides": 3,
+      "abc": {
+        "a": 17,
+        "b": 40,
+        "c": 13,
+        "value": 45.36518488885502
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/MergeResultMessage",
+      "depth": 1,
+      "fields": 3,
+      "overrides": 3,
+      "abc": {
+        "a": 21,
+        "b": 34,
+        "c": 7,
+        "value": 40.570925550201586
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/MessageFuture",
+      "depth": 0,
+      "fields": 6,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 15,
+        "c": 5,
+        "value": 15.84297951775486
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/Version",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 8,
+        "c": 0,
+        "value": 8.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/AbstractResultMessage",
+      "depth": 1,
+      "fields": 4,
+      "overrides": 3,
+      "abc": {
+        "a": 11,
+        "b": 40,
+        "c": 13,
+        "value": 43.474130238568314
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/MergedWarpMessage",
+      "depth": 1,
+      "fields": 4,
+      "overrides": 3,
+      "abc": {
+        "a": 18,
+        "b": 47,
+        "c": 7,
+        "value": 50.813384063650005
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/UncompatibleVersionException",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/AbstractIdentifyRequest",
+      "depth": 1,
+      "fields": 6,
+      "overrides": 2,
+      "abc": {
+        "a": 15,
+        "b": 59,
+        "c": 14,
+        "value": 62.465990746965666
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/HeartbeatMessage",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 1,
+        "value": 3.1622776601683795
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/RpcMessage",
+      "depth": 0,
+      "fields": 6,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/RegisterRMResponse",
+      "depth": 3,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/RegisterTMResponse",
+      "depth": 3,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/RegisterTMRequest",
+      "depth": 2,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 12,
+        "c": 0,
+        "value": 12.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/protocol/ResultCode",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 14,
+        "c": 2,
+        "value": 14.696938456699069
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/model/BranchStatus",
+      "depth": 0,
+      "fields": 12,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 23,
+        "c": 2,
+        "value": 23.430749027719962
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/model/GlobalStatus",
+      "depth": 0,
+      "fields": 16,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 27,
+        "c": 2,
+        "value": 27.367864366808018
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/model/BranchType",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 14,
+        "c": 2,
+        "value": 14.696938456699069
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/service/ServiceManagerStaticConfigImpl",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 4,
+      "abc": {
+        "a": 3,
+        "b": 21,
+        "c": 5,
+        "value": 21.79449471770337
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/service/ConfigurationKeys",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/ClientType",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 14,
+        "c": 2,
+        "value": 14.696938456699069
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl$BatchLogRunnable",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 19,
+        "c": 3,
+        "value": 19.339079605813716
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/RpcContext",
+      "depth": 0,
+      "fields": 10,
+      "overrides": 0,
+      "abc": {
+        "a": 17,
+        "b": 78,
+        "c": 17,
+        "value": 81.62107570964744
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/TransportProtocolType",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 6,
+        "c": 0,
+        "value": 6.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyPoolableFactory",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 8,
+        "b": 87,
+        "c": 18,
+        "value": 89.20201791439474
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RmRpcClient$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RpcServer",
+      "depth": 2,
+      "fields": 4,
+      "overrides": 10,
+      "abc": {
+        "a": 15,
+        "b": 163,
+        "c": 26,
+        "value": 165.7407614318216
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyPoolKey$TransactionRole",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 6,
+        "c": 0,
+        "value": 6.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient",
+      "depth": 1,
+      "fields": 15,
+      "overrides": 5,
+      "abc": {
+        "a": 16,
+        "b": 114,
+        "c": 21,
+        "value": 117.01709276853532
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting",
+      "depth": 0,
+      "fields": 15,
+      "overrides": 0,
+      "abc": {
+        "a": 29,
+        "b": 212,
+        "c": 25,
+        "value": 215.42980295214494
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyServerConfig",
+      "depth": 1,
+      "fields": 19,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 10,
+        "c": 3,
+        "value": 10.44030650891055
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyPoolKey",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$MergedSendRunnable",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 17,
+        "b": 59,
+        "c": 10,
+        "value": 62.20932405998316
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig",
+      "depth": 0,
+      "fields": 13,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 29,
+        "c": 11,
+        "value": 31.080540535840107
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/ChannelAuthHealthChecker$1",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 5,
+        "c": 1,
+        "value": 5.196152422706632
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/TmRpcClient$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 5,
+        "c": 0,
+        "value": 5.0990195135927845
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$WorkThreadMode",
+      "depth": 0,
+      "fields": 6,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 19,
+        "c": 4,
+        "value": 19.4164878389476
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyBaseConfig$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 3,
+        "c": 0,
+        "value": 3.605551275463989
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/NettyClientConfig",
+      "depth": 1,
+      "fields": 28,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 14,
+        "c": 2,
+        "value": 14.142135623730951
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$2",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 10,
+        "c": 2,
+        "value": 10.246950765959598
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 14,
+        "c": 1,
+        "value": 14.071247279470288
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/DefaultChannelPoolHandler",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RmRpcClient",
+      "depth": 2,
+      "fields": 16,
+      "overrides": 12,
+      "abc": {
+        "a": 61,
+        "b": 283,
+        "c": 49,
+        "value": 293.6170975948097
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RpcServerHandler",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 30,
+        "c": 4,
+        "value": 30.28200785945344
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$4",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 7,
+        "c": 0,
+        "value": 7.0710678118654755
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RpcClientHandler",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 26,
+        "c": 0,
+        "value": 26.1725046566048
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/RmMessageListener",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 6,
+        "b": 27,
+        "c": 4,
+        "value": 27.94637722496424
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 5,
+        "b": 28,
+        "c": 4,
+        "value": 28.722813232690143
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/TmRpcClient",
+      "depth": 2,
+      "fields": 16,
+      "overrides": 12,
+      "abc": {
+        "a": 40,
+        "b": 219,
+        "c": 37,
+        "value": 225.67675999092154
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer",
+      "depth": 1,
+      "fields": 7,
+      "overrides": 3,
+      "abc": {
+        "a": 3,
+        "b": 78,
+        "c": 6,
+        "value": 78.28793010419933
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/MessageCodecHandler",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 0,
+      "abc": {
+        "a": 34,
+        "b": 132,
+        "c": 32,
+        "value": 140.0142849854971
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemoting$3",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 7,
+        "c": 0,
+        "value": 7.0710678118654755
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 12,
+        "c": 0,
+        "value": 12.041594578792296
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingServer$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 10,
+        "c": 1,
+        "value": 10.04987562112089
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/AbstractRpcRemotingClient$1$1",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 1,
+        "b": 15,
+        "c": 0,
+        "value": 15.033296378372908
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/netty/TransportServerType",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 5,
+        "c": 0,
+        "value": 5.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/ChannelManager",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 73,
+        "b": 241,
+        "c": 54,
+        "value": 257.5383466592888
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/rpc/DefaultServerMessageListenerImpl",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 4,
+      "abc": {
+        "a": 16,
+        "b": 96,
+        "c": 14,
+        "value": 98.32598842625484
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/exception/TransactionException",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 0,
+        "value": 7.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/exception/TransactionExceptionCode",
+      "depth": 0,
+      "fields": 16,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 27,
+        "c": 2,
+        "value": 27.367864366808018
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/core/exception/AbstractExceptionHander",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 21,
+        "c": 0,
+        "value": 21.095023109728988
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/common/ApplicationKeeper$1",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 19,
+        "c": 0,
+        "value": 19.1049731745428
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/common/ApplicationKeeper",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 12,
+        "c": 0,
+        "value": 12.36931687685298
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/DataSourceBasicTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 13,
+        "c": 0,
+        "value": 13.601470508735444
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/client/AppTest",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 7,
+        "b": 23,
+        "c": 2,
+        "value": 24.124676163629637
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/client/AppTest$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 6,
+        "c": 0,
+        "value": 6.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/client/AppTest$MyBusinessException",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/test/DataSourceBasicTest$1",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 7,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/FileConfigurationTest",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 6,
+        "c": 0,
+        "value": 6.324555320336759
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/FileConfiguration",
+      "depth": 0,
+      "fields": 6,
+      "overrides": 21,
+      "abc": {
+        "a": 7,
+        "b": 49,
+        "c": 0,
+        "value": 49.49747468305833
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/ConfigFuture",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 29,
+        "c": 6,
+        "value": 29.68164415931166
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/ConfigurationFactory",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/FileConfiguration$ConfigOperateRunnable",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 19,
+        "c": 8,
+        "value": 20.71231517720798
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/config/ConfigFuture$ConfigOperation",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 0,
+        "value": 7.0
+      }
+    },
+    {
+      "name": "ServerTest",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 10,
+        "c": 0,
+        "value": 10.04987562112089
+      }
+    },
+    {
+      "name": "WriteStoreTest",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 19,
+        "b": 99,
+        "c": 9,
+        "value": 101.20770721639731
+      }
+    },
+    {
+      "name": "WriteStoreTest$1",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 16,
+      "abc": {
+        "a": 8,
+        "b": 17,
+        "c": 1,
+        "value": 18.81488772222678
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 4,
+        "c": 0,
+        "value": 4.123105625617661
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$4",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 4,
+        "c": 0,
+        "value": 4.123105625617661
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCoordinator",
+      "depth": 2,
+      "fields": 7,
+      "overrides": 11,
+      "abc": {
+        "a": 28,
+        "b": 220,
+        "c": 13,
+        "value": 222.15535104966526
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$3",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 4,
+        "c": 0,
+        "value": 4.123105625617661
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/CoreFactory$SingletonHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCoordinator$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 4,
+        "c": 0,
+        "value": 4.123105625617661
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCore",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 10,
+      "abc": {
+        "a": 25,
+        "b": 236,
+        "c": 30,
+        "value": 239.2091135387613
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/DefaultCore$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 5,
+        "c": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/coordinator/CoreFactory",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/lock/DefaultLockManagerImpl",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 2,
+      "abc": {
+        "a": 46,
+        "b": 80,
+        "c": 17,
+        "value": 93.83496150156401
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/lock/LockManagerFactory$SingletonHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/lock/LockManagerFactory",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/Server",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 5,
+        "b": 19,
+        "c": 2,
+        "value": 19.748417658131498
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$5",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$7",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$3",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$1",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$6",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$4",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/UUIDGenerator",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 10,
+        "b": 14,
+        "c": 2,
+        "value": 17.320508075688775
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 7,
+      "abc": {
+        "a": 7,
+        "b": 22,
+        "c": 0,
+        "value": 23.08679276123039
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/AbstractTCInboundHandler$2",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/FileTransactionStoreManager$WriteDataFileRunnable",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 20,
+        "b": 103,
+        "c": 16,
+        "value": 106.13670430157515
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/TransactionWriteFuture",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 27,
+        "c": 5,
+        "value": 27.477263328068172
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/TransactionWriteStore$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 7,
+        "c": 0,
+        "value": 9.219544457292887
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/TransactionWriteStore",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 2,
+      "abc": {
+        "a": 12,
+        "b": 17,
+        "c": 1,
+        "value": 20.83266665599966
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/FileTransactionStoreManager",
+      "depth": 0,
+      "fields": 28,
+      "overrides": 4,
+      "abc": {
+        "a": 46,
+        "b": 130,
+        "c": 22,
+        "value": 139.64240043768942
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/store/TransactionStoreManager$LogOperation",
+      "depth": 0,
+      "fields": 8,
+      "overrides": 0,
+      "abc": {
+        "a": 7,
+        "b": 9,
+        "c": 1,
+        "value": 11.445523142259598
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/GlobalSession",
+      "depth": 0,
+      "fields": 10,
+      "overrides": 10,
+      "abc": {
+        "a": 37,
+        "b": 99,
+        "c": 21,
+        "value": 107.75435026020992
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/SessionHolder",
+      "depth": 0,
+      "fields": 8,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 20,
+        "c": 6,
+        "value": 20.904544960366874
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/DefaultSessionManager$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 4,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/SessionCondition",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/AbstractSessionManager",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 16,
+      "abc": {
+        "a": 3,
+        "b": 95,
+        "c": 9,
+        "value": 95.4725091322104
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/FileBasedSessionManager",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 6,
+        "c": 0,
+        "value": 6.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/BranchSession",
+      "depth": 0,
+      "fields": 12,
+      "overrides": 4,
+      "abc": {
+        "a": 40,
+        "b": 101,
+        "c": 22,
+        "value": 110.83771921146699
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/server/session/DefaultSessionManager",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/APITest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 5,
+        "c": 0,
+        "value": 5.385164807134504
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/DefaultTransactionManager$SingletonHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/TMClient",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/GlobalTransactionRole",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 5,
+        "c": 0,
+        "value": 5.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/TransactionalExecutor$Code",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 0,
+        "value": 7.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/TransactionalExecutor$ExecutionException",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/GlobalTransactionContext",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 5,
+        "b": 14,
+        "c": 3,
+        "value": 15.165750888103101
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DefaultGlobalTransaction",
+      "depth": 0,
+      "fields": 7,
+      "overrides": 7,
+      "abc": {
+        "a": 0,
+        "b": 28,
+        "c": 7,
+        "value": 28.861739379323623
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/TransactionalTemplate",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 7,
+        "b": 12,
+        "c": 0,
+        "value": 13.892443989449804
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DefaultFailureHandlerImpl",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 17,
+        "c": 0,
+        "value": 17.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/DefaultTransactionManager",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 4,
+      "abc": {
+        "a": 12,
+        "b": 26,
+        "c": 0,
+        "value": 28.635642126552707
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/DefaultTransactionManager$1",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "value": 0.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/XID",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 13,
+        "c": 2,
+        "value": 13.30413469565007
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/Constants",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/util/BlobUtils",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 13,
+        "c": 3,
+        "value": 14.628738838327793
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/util/StringUtils",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 11,
+        "c": 5,
+        "value": 12.449899597988733
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/util/NetUtil",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 28,
+        "b": 77,
+        "c": 16,
+        "value": 83.48053665376139
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/loader/EnhancedServiceNotFoundException",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 15,
+        "c": 0,
+        "value": 15.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/loader/EnhancedServiceLoader",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 35,
+        "b": 102,
+        "c": 21,
+        "value": 109.86355173577815
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/loader/EnhancedServiceLoader$1",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 6,
+        "b": 11,
+        "c": 2,
+        "value": 12.68857754044952
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/thread/NamedThreadFactory",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 18,
+        "c": 2,
+        "value": 18.35755975068582
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/exception/NotSupportYetException",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/exception/FrameworkException",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 17,
+        "c": 2,
+        "value": 17.11724276862369
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/exception/FrameworkErrorCode",
+      "depth": 0,
+      "fields": 21,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 21,
+        "c": 0,
+        "value": 21.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/common/exception/ShouldNeverHappenException",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockConnection$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/BranchUndoLogTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 10,
+        "b": 41,
+        "c": 0,
+        "value": 42.20189569201838
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 42,
+        "b": 164,
+        "c": 0,
+        "value": 169.29264603047588
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorTest$MockTableMeta",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/StatementProxy$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy",
+      "depth": 3,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 2,
+        "b": 13,
+        "c": 1,
+        "value": 13.19090595827292
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/DataSourceManager",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 8,
+      "abc": {
+        "a": 15,
+        "b": 77,
+        "c": 5,
+        "value": 78.60661549767933
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AsyncWorker$Phase2Context",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$3",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/DataSourceProxy",
+      "depth": 1,
+      "fields": 2,
+      "overrides": 2,
+      "abc": {
+        "a": 2,
+        "b": 17,
+        "c": 1,
+        "value": 17.146428199482248
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AbstractConnectionProxy",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 9,
+        "b": 66,
+        "c": 0,
+        "value": 66.61080993352356
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/PreparedStatementProxy$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/StatementProxy$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AbstractStatementProxy",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 39,
+        "c": 1,
+        "value": 39.01281840626232
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/ConnectionProxy",
+      "depth": 1,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 20,
+        "b": 94,
+        "c": 16,
+        "value": 97.4268956705488
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/AbstractUndoExecutor",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 14,
+        "b": 28,
+        "c": 5,
+        "value": 31.701734968294716
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoLogManager",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 28,
+        "b": 91,
+        "c": 14,
+        "value": 96.23408959407264
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 4,
+        "c": 0,
+        "value": 5.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/SQLUndoLog",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 2,
+        "value": 3.605551275463989
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory$SingletonHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/BranchUndoLog",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoUpdateExecutor",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 9,
+        "b": 35,
+        "c": 5,
+        "value": 36.4828726939094
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoInsertExecutor",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 3,
+      "abc": {
+        "a": 8,
+        "b": 30,
+        "c": 4,
+        "value": 31.304951684997057
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/mysql/MySQLUndoDeleteExecutor",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 12,
+        "b": 36,
+        "c": 6,
+        "value": 38.41874542459709
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/JSONBasedUndoLogParser",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoExecutorFactory",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 9,
+        "c": 2,
+        "value": 9.219544457292887
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/undo/UndoLogParserFactory",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AbstractDataSourceProxy",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 8,
+        "c": 0,
+        "value": 8.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/StatementProxy",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 9,
+        "c": 0,
+        "value": 9.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/DataSourceManager$SingletonHolder",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/UpdateExecutor",
+      "depth": 2,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 38,
+        "b": 90,
+        "c": 22,
+        "value": 100.13990213696037
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/InsertExecutor",
+      "depth": 2,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 32,
+        "b": 73,
+        "c": 18,
+        "value": 81.7129120763665
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/LockRetryController",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 7,
+        "c": 1,
+        "value": 7.14142842854285
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/SelectForUpdateExecutor",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 26,
+        "b": 59,
+        "c": 18,
+        "value": 66.94027188471824
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/LockWaitTimeoutException",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 5,
+        "c": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/ExecuteTemplate",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 10,
+        "b": 18,
+        "c": 4,
+        "value": 20.97617696340303
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/BaseTransactionalExecutor",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 1,
+      "abc": {
+        "a": 4,
+        "b": 22,
+        "c": 3,
+        "value": 22.561028345356956
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/DeleteExecutor",
+      "depth": 2,
+      "fields": 0,
+      "overrides": 2,
+      "abc": {
+        "a": 23,
+        "b": 48,
+        "c": 12,
+        "value": 54.56189146281496
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/AbstractDMLBaseExecutor",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 1,
+      "abc": {
+        "a": 10,
+        "b": 21,
+        "c": 1,
+        "value": 23.280893453645632
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/LockConflictException",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/exec/PlainExecutor",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AsyncWorker",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 2,
+      "abc": {
+        "a": 19,
+        "b": 69,
+        "c": 9,
+        "value": 72.131823767322
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/ConnectionContext",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 24,
+        "c": 9,
+        "value": 25.709920264364882
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AbstractPreparedStatementProxy",
+      "depth": 2,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 117,
+        "c": 1,
+        "value": 117.02136557056579
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/AsyncWorker$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 9,
+        "c": 0,
+        "value": 9.055385138137417
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/SQLParsingException",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/SQLVisitorFactory",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 11,
+        "b": 17,
+        "c": 8,
+        "value": 21.77154105707724
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 10,
+        "b": 36,
+        "c": 4,
+        "value": 37.57658845611187
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/KeyType",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 5,
+        "c": 0,
+        "value": 5.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/Field",
+      "depth": 0,
+      "fields": 4,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 5,
+        "c": 0,
+        "value": 5.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/Null",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "value": 2.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 8,
+        "c": 1,
+        "value": 8.306623862918075
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$1",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 5,
+        "b": 12,
+        "c": 3,
+        "value": 13.341664064126334
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 47,
+        "b": 213,
+        "c": 34,
+        "value": 220.75778581966253
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/IndexMeta",
+      "depth": 0,
+      "fields": 9,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 10,
+        "c": 0,
+        "value": 10.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableMetaCache$1",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 29,
+        "b": 109,
+        "c": 21,
+        "value": 114.73011810331235
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/IndexType",
+      "depth": 0,
+      "fields": 6,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 14,
+        "c": 2,
+        "value": 14.696938456699069
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/Row",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 3,
+        "b": 11,
+        "c": 3,
+        "value": 11.789826122551595
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/ColumnMeta",
+      "depth": 0,
+      "fields": 18,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 50,
+        "c": 0,
+        "value": 50.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableRecords$2",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 4,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/struct/TableMeta$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 5,
+        "c": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$1",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 8,
+        "c": 1,
+        "value": 8.12403840463596
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 5,
+      "abc": {
+        "a": 10,
+        "b": 21,
+        "c": 2,
+        "value": 23.345235059857504
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 7,
+      "abc": {
+        "a": 23,
+        "b": 66,
+        "c": 9,
+        "value": 70.46985170979147
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 5,
+      "abc": {
+        "a": 18,
+        "b": 29,
+        "c": 4,
+        "value": 34.36568055487916
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLSelectForUpdateRecognizer$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$1",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 8,
+        "c": 1,
+        "value": 8.12403840463596
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLInsertRecognizer",
+      "depth": 1,
+      "fields": 1,
+      "overrides": 5,
+      "abc": {
+        "a": 16,
+        "b": 53,
+        "c": 6,
+        "value": 55.68662316930342
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLUpdateRecognizer$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/BaseRecognizer$VMarker",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/druid/MySQLDeleteRecognizer$2",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 8,
+        "c": 1,
+        "value": 8.12403840463596
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/datasource/sql/SQLType",
+      "depth": 0,
+      "fields": 49,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 57,
+        "c": 2,
+        "value": 57.175169435691224
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/AbstractRMHandlerAT$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/AbstractRMHandlerAT",
+      "depth": 1,
+      "fields": 0,
+      "overrides": 4,
+      "abc": {
+        "a": 3,
+        "b": 11,
+        "c": 1,
+        "value": 11.445523142259598
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/AbstractRMHandlerAT$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 1,
+      "abc": {
+        "a": 0,
+        "b": 3,
+        "c": 0,
+        "value": 3.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/RMClientAT",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 2,
+        "b": 11,
+        "c": 0,
+        "value": 11.180339887498949
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/rm/RMHandlerAT",
+      "depth": 2,
+      "fields": 2,
+      "overrides": 2,
+      "abc": {
+        "a": 10,
+        "b": 45,
+        "c": 0,
+        "value": 46.09772228646444
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode$1",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 4,
+        "c": 0,
+        "value": 4.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$2",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 3,
+      "abc": {
+        "a": 2,
+        "b": 26,
+        "c": 0,
+        "value": 26.076809620810597
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 5,
+        "c": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode$MyFailureHandler$1",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "value": 3.1622776601683795
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/api/DemoCode",
+      "depth": 0,
+      "fields": 0,
+      "overrides": 0,
+      "abc": {
+        "a": 12,
+        "b": 39,
+        "c": 1,
+        "value": 40.8166632639171
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 1,
+      "abc": {
+        "a": 7,
+        "b": 27,
+        "c": 0,
+        "value": 27.892651361962706
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/impl/StorageServiceImpl",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 4,
+        "b": 19,
+        "c": 0,
+        "value": 19.4164878389476
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/impl/OrderServiceImpl$1",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 1,
+        "b": 8,
+        "c": 0,
+        "value": 8.06225774829855
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/impl/BusinessServiceImpl",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 1,
+      "abc": {
+        "a": 2,
+        "b": 19,
+        "c": 0,
+        "value": 19.1049731745428
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/impl/AccountServiceImpl",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 1,
+      "abc": {
+        "a": 4,
+        "b": 19,
+        "c": 0,
+        "value": 19.4164878389476
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/tm/dubbo/Order",
+      "depth": 0,
+      "fields": 5,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 16,
+        "c": 0,
+        "value": 16.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/dubbo/TransactionPropagationFilter",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 8,
+        "b": 71,
+        "c": 12,
+        "value": 72.44998274671983
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$1",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 3,
+      "abc": {
+        "a": 0,
+        "b": 7,
+        "c": 1,
+        "value": 7.0710678118654755
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/spring/annotation/MethodDesc",
+      "depth": 0,
+      "fields": 2,
+      "overrides": 0,
+      "abc": {
+        "a": 0,
+        "b": 1,
+        "c": 0,
+        "value": 1.0
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor$2",
+      "depth": 0,
+      "fields": 1,
+      "overrides": 0,
+      "abc": {
+        "a": 4,
+        "b": 5,
+        "c": 0,
+        "value": 6.4031242374328485
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/spring/annotation/GlobalTransactionalInterceptor",
+      "depth": 0,
+      "fields": 3,
+      "overrides": 0,
+      "abc": {
+        "a": 12,
+        "b": 41,
+        "c": 6,
+        "value": 43.139309220245984
+      }
+    },
+    {
+      "name": "com/alibaba/fescar/spring/annotation/GlobalTransactionScanner",
+      "depth": 0,
+      "fields": 12,
+      "overrides": 0,
+      "abc": {
+        "a": 24,
+        "b": 85,
+        "c": 19,
+        "value": 90.34378783292186
+      }
+    }
+  ]
+}
